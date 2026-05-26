@@ -1,0 +1,9 @@
+__pycache__/
+.vscode/
+*.ipynb_checkpoints/
+
+# This blocks all your individual script files
+*.py
+
+# If you also want to block the raw data
+*.csv
